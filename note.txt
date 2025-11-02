@@ -1,0 +1,5 @@
+Implementation notes and limitations:
+- This PoC intentionally uses a very simple protocol: bidirectional QUIC stream carrying a single JSON request and a single JSON response.
+- For a more realistic HTTP/4, you would integrate with HTTP/3 frames or define framed binary protocol on top of QUIC.
+- The JWS attestation here signs only metadata (and a base64url of the payload). In real deployments, canonicalization and selective disclosure are required.
+- Use asymmetric keys and DIDs for real attestation. Use proper TLS validation.
